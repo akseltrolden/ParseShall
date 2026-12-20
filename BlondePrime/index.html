@@ -1,0 +1,84 @@
+<html>
+
+<head>
+  <style></style>
+</head>
+<script src="http://ajax.googleapis.com/ajax/libs/angularjs/1.3.14/angular.min.js"></script>
+
+<body>
+  <div ng-app="">
+    <p>Character Name: <input type="text" ng-model="name"> {{name}}</p>
+  </div>
+  <div class="flex-container">
+    <input value="0" type="number" id="r100" class="button" onclick="document.getElementById('disPut100').innerHTML = rolld(100) + eval(document.getElementById('r100').value);"></input>
+    <input value="0" type="number" id="r20" class="button" onclick="document.getElementById('disPut20').innerHTML = rolld(20) + eval(document.getElementById('r20').value);"></input>
+    <input value="0" type="number" id="r12" class="button" onclick="document.getElementById('disPut12').innerHTML = rolld(12) + eval(document.getElementById('r12').value);"></input>
+    <input value="0" type="number" id="r10" class="button" onclick="document.getElementById('disPut10').innerHTML = rolld(10) + eval(document.getElementById('r10').value);"></input>
+    <input value="0" type="number" id="r8" class="button" onclick="document.getElementById('disPut8').innerHTML = rolld(8) + eval(document.getElementById('r8').value);"></input>
+    <input value="0" type="number" id="r6" class="button" onclick="document.getElementById('disPut6').innerHTML = rolld(6) + eval(document.getElementById('r6').value);"></input>
+    <input value="0" type="number" id="r4" class="button" onclick="document.getElementById('disPut4').innerHTML = rolld(4) + eval(document.getElementById('r4').value);"></input>
+    <input value="0" type="number" id="r3" class="button" onclick="document.getElementById('disPut3').innerHTML = rolld(3) + eval(document.getElementById('r3').value);"></input>
+    <input value="0" type="number" id="r2" class="button" onclick="document.getElementById('disPut2').innerHTML = rolld(2) + eval(document.getElementById('r2').value);"></input>
+
+    <div><label>D100</label><label>D20&nbsp</label><label>D12&nbsp</label><label>D10&nbsp</label><label>D8&nbsp&nbsp</label><label>D6&nbsp&nbsp</label><label>D4&nbsp&nbsp</label><label>D3&nbsp&nbsp</label><label>D2&nbsp&nbsp</label></div>
+    <table>
+      <tr>
+        <td>
+          <form placeholder="0" id="disPut100" class="form" for="r100 r100add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut20" class="form" for="r20 r20add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut12" class="form" for="r12 r12add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut10" class="form" for="r10 r10add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut8" class="form" for="r8 r8add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut6" class="form" for="r6 r6add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut4" class="form" for="r4 r4add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut3" class="form" for="r3 r3add">&nbsp</form>
+        </td>
+        <td>
+          <form placeholder="0" id="disPut2" class="form" for="r2 r2add">&nbsp</form>
+        </td>
+      <tr>
+        <td>
+          <input value="SLTwo" type="text" id="rS2" class="button" onclick="document.getElementById('disPutS2').innerHTML = SL2();"></input>
+          <label>SL2 &nbsp &nbsp</lable>
+            <form placeholder="0" id="disPutS2" class="form" for="rS2">&nbsp</form>
+        <td>
+          <input value="SLThree" type="text" id="rS3" class="button" onclick="document.getElementById('disPutS3').innerHTML = SL3();"></input>
+          <label>SL3 &nbsp &nbsp</lable>
+            <form placeholder="0" id="disPutS3" class="form" for="rS3">&nbsp</form>
+      </tr>
+    </table>
+    <form action=""><input type="text" value=" " id="littleLamb" class="form" oninput=""></input>
+      <form type="text" id="lamb" class="form output" value="0">
+      </form>
+    </form>
+  </div>
+  <div>
+
+    <div>
+      <script></script>
+
+      <div>
+        <svg width="200" height="200">
+          <polygon points="15 165,22 180,25 165,28 180,35 165,35 180,15 180" style="fill:lime;stroke:purple;stroke-width:1;" />
+          <polygon points="15 190,20 200,30 200,35 190,30 190,28 195,22 195,20 190" style="fill:lime;stroke:purple;stroke-width:1;" />
+          <text fill="purple" font-size="14" font-family="Verdana" x="20" y="190">∞</text>
+        </svg>
+      </div>
+
+</body>
+
+</html>
