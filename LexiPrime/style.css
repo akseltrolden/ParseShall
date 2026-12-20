@@ -1,0 +1,49 @@
+
+div {
+  font: 24px "Lucida Sans Unicode";
+}
+#container {
+  position:fixed;
+  top: 40px;
+}
+
+
+
+#container #backdrop {
+  position:fixed;
+  top:45px;
+  left: 10px;
+  border: 1px solid black;
+}
+form {
+  position:relative;
+  top: 20px;
+  left: 20px;
+  font: 14px "Lucida Sans Unicode";
+}
+
+#container #overlay {
+  position: absolute;
+  top: 90px;
+  left: 20px;
+}
+#container #command {
+  position:relative;
+}
+#container #texter {
+  position: relative;
+  margin-right:330px;
+}
+
+#apps {
+  position: fixed;
+  top: 10px;
+  left: 920px;
+  
+}
+
+#insideweb {
+  position: absolute;
+  top: 45px;
+  left:920px;
+}
