@@ -1,0 +1,43 @@
+
+.flex-container {
+  border: 5px solid black;
+  position: fixed;
+  width: 920px;
+  height: 420px;
+  z-index: 0;
+}
+.button {
+  border: 5px ridge green;
+  border-radius: 25px;
+        position: relative;
+        padding: 20px 10px 20px 10px;
+        width: 40px;
+  margin: 20px 14px 20px 14px;
+  color: rgba(0 , 0 , 0 , 0.5);
+  background-color: rgba(30 , 255 , 150 , .75);
+  z-index: 1;
+}
+label {
+  border: 0px solid;
+  color: rgba(99,56,99,0.75);
+  margin: 14px 24.5px 14px 12px;
+  padding: 18px;
+  background-color: rgba(50 , 255 , 50 , .1);
+  z-index; 1;
+}
+#outputer {
+  position: fixed;
+  background-color: rgba(100,100,100,1);
+  margin:10px 10px 10px 0;
+  z-index: 1;
+}
+.form {
+  border: 1px dotted purple;
+  position: relative;
+  margin: 14px 18px 14px 18px;
+  width: 60px;
+  z-index: 1;
+}
+#littleLamb {
+  margin: 200px 0px 0px 25px;
+}
